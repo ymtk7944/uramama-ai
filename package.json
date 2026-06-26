@@ -1,0 +1,14 @@
+{
+  "name": "uramama-ai",
+  "version": "0.1.0",
+  "description": "裏ママAI（仮）MVP - 夜職向けAIメンタルケアLINEボット（8 AI WORKS）",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "tryout": "node src/cli_test.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "express": "^4.21.0"
+  }
+}
